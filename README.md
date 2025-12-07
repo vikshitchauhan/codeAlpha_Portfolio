@@ -1,6 +1,5 @@
-# Kundan Kumar - Portfolio Website
+# Vikshit Chauhan - Portfolio Website
 
-![Portfolio Screenshot](images/web-view.png)
 
 A modern, responsive portfolio website showcasing my skills, projects, and experience as a Frontend Developer. Built with HTML, CSS, and JavaScript.
 
